@@ -730,3 +730,7 @@ run_utc,dataset,rows_added,rows_total,conflicts
 2026-11-27T22:14:55+00:00,market_summary,0,294,0
 2026-11-27T22:14:55+00:00,securities,0,38028,0
 2026-11-27T22:14:55+00:00,today_price,0,97517,0
+2026-11-30T22:58:09+00:00,indices,17,5037,586
+2026-11-30T22:58:09+00:00,market_summary,1,295,0
+2026-11-30T22:58:09+00:00,securities,445,38473,0
+2026-11-30T22:58:09+00:00,today_price,0,97517,0
