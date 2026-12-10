@@ -1,4 +1,5 @@
 url_hash,scorer_version,source,title,sentiment,score,confidence,company_raw,symbol,model,scored_utc
+64e1f56a067da054,gpt4omini-headline-v2,sharesansar,Reminder! Last Trading Day to Secure Dividend of Bhagawati Hydropower Development Company Limited,neutral,0.0,0.9,Bhagawati Hydropower Development Company Limited,AHPC,gpt-4o-mini,2026-12-10T04:23:10+00:00
 4e6041b88854ea24,gpt4omini-headline-v2,sharesansar,Bonus Shares of Aatmanirbhar Laghubitta Bittiya Sanstha Limited Listed on NEPSE,neutral,0.0,0.9,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,ANLB,gpt-4o-mini,2026-09-17T14:28:57+00:00
 1effb545826ec65d,gpt4omini-headline-v2,sharesansar,Infomerics Nepal Upgrades Rating of Lalitpur Bishal Bazar Multiplex,bullish,0.6,0.8,Lalitpur Bishal Bazar Multiplex,BBC,gpt-4o-mini,2026-09-24T14:28:34+00:00
 916ac2cf1ff91b9c,gpt4omini-headline-v2,sharesansar,ICRA Nepal Assigns B- Issuer Rating to Dolti Power and Bhugol Energy Development,bearish,-0.6,0.7,Bhugol Energy Development,BEDC,gpt-4o-mini,2026-09-30T16:07:00+00:00
@@ -88,7 +89,6 @@ f3468a00f6b2cb2e,gpt4omini-headline-v2,sharesansar,Nepal Investment Mega Bank As
 e4d39cf1ae8462cb,gpt4omini-headline-v2,sharesansar,Bonus Shares of Nepal Lube Oil Limited Listed on NEPSE,bullish,0.5,0.7,Nepal Lube Oil Limited,NLO,gpt-4o-mini,2026-11-25T19:37:10+00:00
 5997b8da3b928c02,gpt4omini-headline-v2,sharesansar,NMB Bank Leads Rs. 44.55 Billion Financing for 440 MW Tila-1 Hydropower Project,bullish,0.6,0.8,NMB Bank,NMB,gpt-4o-mini,2026-08-20T10:06:41+00:00
 e7c77710838654bd,gpt4omini-headline-v2,sharesansar,Government Approves IPO of NRN Nepal Development Fund; Rs. 10 Arba Investment Projects to Move Ahead,bullish,0.7,0.8,NRN Nepal Development Fund,NRN,gpt-4o-mini,2026-08-12T10:44:02+00:00
-af48ddd405c903ed,gpt4omini-headline-v2,sharesansar,"Nabil Bank’s SHE Project Reaches 170,000 Girls Across 352 Schools",bullish,0.6,0.7,Nabil Bank,None,gpt-4o-mini,2026-12-10T00:23:41+00:00
 b1bdc17ee003598b,gpt4omini-headline-v2,sharesansar,"After Successful Merger Between PFL and SFCL, Shares of Pokhara Finance Limited Listed in NEPSE",bullish,0.7,0.9,Pokhara Finance Limited,PFL,gpt-4o-mini,2026-09-15T14:30:05+00:00
 3aa2abd06ff27e8f,gpt4omini-headline-v2,sharesansar,"ICRA Nepal Downgrades Rating of Prabhu Bank, Withdraws Laxmi Sunrise Bank Rating",bearish,-0.7,0.9,Prabhu Bank,PSF,gpt-4o-mini,2026-09-14T16:00:55+00:00
 56bb92a4e4349bcf,gpt4omini-headline-v2,sharesansar,Nepal SBI Bank Price Adjusted for 3.40% Bonus Share; Will Open at 431.33,neutral,0.0,0.9,Nepal SBI Bank,SBI,gpt-4o-mini,2026-12-02T11:55:42+00:00
@@ -554,6 +554,7 @@ aa10b5afc6c8a605,gpt4omini-headline-v2,sharesansar,Terhathum Power Reports 288.3
 91f9a33a1294395b,gpt4omini-headline-v2,sharesansar,Six Bills Introduced in Lower House Today,neutral,0.0,0.7,,,gpt-4o-mini,2026-09-28T17:50:13+00:00
 9267c2129b631a01,gpt4omini-headline-v2,sharesansar,"Advance Public Transport Ticket Booking to Open from Ashwin 23 Ahead of Dashain, Tihar",neutral,0.0,0.7,,,gpt-4o-mini,2026-10-06T16:17:38+00:00
 932a09ef3239269b,gpt4omini-headline-v2,sharesansar,Machhapuchchhre Bank Wins Third Consecutive Visa Award at Visa Leadership Conclave,bullish,0.5,0.8,Machhapuchchhre Bank,,gpt-4o-mini,2026-11-27T19:14:41+00:00
+93505634a12ef9dd,gpt4omini-headline-v2,sharesansar,Kantipur Pharmaceuticals Lab Limited Closing IPO Shares to Project-Affected Locals of Kavrepalanchowk From Today,neutral,0.0,0.9,Kantipur Pharmaceuticals Lab Limited,,gpt-4o-mini,2026-12-10T04:23:10+00:00
 9376fe36bc08e57b,gpt4omini-headline-v2,sharesansar,Government Declares Public Holiday on Bhadra 23 for Gen Z Martyr's Day,neutral,0.0,0.9,,,gpt-4o-mini,2026-09-03T13:54:02+00:00
 93a6a694bdc53a3b,gpt4omini-headline-v2,sharesansar,Cabinet Meeting Scheduled for 3 PM Today,neutral,0.0,0.9,,,gpt-4o-mini,2026-10-09T16:36:53+00:00
 93b03695ea8b7463,gpt4omini-headline-v2,sharesansar,First Microfinance Laghubitta Posts Rs. 1.77 Crore Net Profit in Q1 FY 2083/84; Net Interest Income Rises 7.33%,bullish,0.7,0.9,First Microfinance Laghubitta,,gpt-4o-mini,2026-10-29T16:25:54+00:00
@@ -651,6 +652,7 @@ ad2a0fb700be9a8f,gpt4omini-headline-v2,sharesansar,"Top 10 Low Float Development
 ad4f39071fe6f923,gpt4omini-headline-v2,sharesansar,Central Bank to Absorb 200 Billion From BFI's Today,bearish,-0.6,0.8,,,gpt-4o-mini,2026-11-13T17:24:08+00:00
 aeb7f40b8f639aaf,gpt4omini-headline-v2,sharesansar,NEPSE to Remain Closed Today for Janai Purnima Holiday,neutral,0.0,0.9,,,gpt-4o-mini,2026-08-28T21:00:33+00:00
 aefe0e0e278e2e43,gpt4omini-headline-v2,sharesansar,Muktinath Bikas Bank Unveils Special Agriculture and SME Loan Scheme for Festive Season,bullish,0.5,0.8,Muktinath Bikas Bank,,gpt-4o-mini,2026-08-20T10:06:41+00:00
+af48ddd405c903ed,gpt4omini-headline-v2,sharesansar,"Nabil Bank’s SHE Project Reaches 170,000 Girls Across 352 Schools",bullish,0.6,0.7,Nabil Bank,,gpt-4o-mini,2026-12-10T00:23:41+00:00
 af82b4ee8d84d1c7,gpt4omini-headline-v2,sharesansar,KENT RO Promotes Pure Water and Healthy Living This Dashain,neutral,0.0,0.9,KENT RO,,gpt-4o-mini,2026-10-14T14:42:42+00:00
 afb9ac67dd93ca54,gpt4omini-headline-v2,sharesansar,When Will NEPSE Rise?,neutral,0.0,0.9,,,gpt-4o-mini,2026-08-20T14:08:03+00:00
 afec00c4d3ee3a5f,gpt4omini-headline-v2,sharesansar,"Cabinet Unveils 7 Key Decisions, Approves $5 Million ADB Grant for Flood Relief",neutral,0.0,0.9,,,gpt-4o-mini,2026-09-03T13:54:02+00:00
