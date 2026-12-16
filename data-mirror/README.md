@@ -14,7 +14,7 @@ permanently. The rows here cannot be re-fetched from upstream.
 CSV rather than parquet so restores need nothing but a text reader,
 and so daily commits stay small.
 
-Last updated: 2026-12-16T04:33:48+00:00
+Last updated: 2026-12-16T06:47:00+00:00
 
 ```
 archive/company_info: 645 rows
@@ -29,7 +29,7 @@ deep/reddit_daily: 2376 rows
 orderbook/orderbook: 645 rows
 fundamentals/dividend_history: 1204 rows
 fundamentals/fundamentals: 278 rows
-news/headlines: 1110 rows
-news/sentiment: 950 rows
+news/headlines: 1120 rows
+news/sentiment: 960 rows
 predictions: 1 file(s)
 ```
