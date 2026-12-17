@@ -14,22 +14,22 @@ permanently. The rows here cannot be re-fetched from upstream.
 CSV rather than parquet so restores need nothing but a text reader,
 and so daily commits stay small.
 
-Last updated: 2026-12-17T15:07:36+00:00
+Last updated: 2026-12-17T16:05:18+00:00
 
 ```
 archive/company_info: 645 rows
 archive/corporate_actions: 171 rows
-archive/indices: 5241 rows
-archive/market_summary: 307 rows
-archive/securities: 43813 rows
+archive/indices: 5258 rows
+archive/market_summary: 308 rows
+archive/securities: 44258 rows
 archive/ticker_history: 1120 rows
-archive/today_price: 103231 rows
+archive/today_price: 103939 rows
 deep/nepse_index_deep: 2434 rows
 deep/reddit_daily: 2376 rows
 orderbook/orderbook: 645 rows
 fundamentals/dividend_history: 1204 rows
 fundamentals/fundamentals: 278 rows
-news/headlines: 1130 rows
-news/sentiment: 970 rows
+news/headlines: 1141 rows
+news/sentiment: 980 rows
 predictions: 1 file(s)
 ```
