@@ -304,3 +304,5 @@ run_utc,dataset,rows_added,rows_total,conflicts
 2026-12-25T19:24:28+00:00,headlines,2,1188,1
 2026-12-28T23:28:16+00:00,headlines,12,1200,1
 2026-12-28T23:28:30+00:00,sentiment,11,1034,0
+2026-12-29T17:33:42+00:00,headlines,12,1212,1
+2026-12-29T17:33:53+00:00,sentiment,10,1044,0
