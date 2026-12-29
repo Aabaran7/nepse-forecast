@@ -14,7 +14,7 @@ permanently. The rows here cannot be re-fetched from upstream.
 CSV rather than parquet so restores need nothing but a text reader,
 and so daily commits stay small.
 
-Last updated: 2026-12-29T17:33:59+00:00
+Last updated: 2026-12-29T20:55:07+00:00
 
 ```
 archive/company_info: 645 rows
